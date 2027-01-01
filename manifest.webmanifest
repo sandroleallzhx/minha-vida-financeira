@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Minha Vida Financeira — AURA Connect",
+  "name": "Minha Vida Financeira — AURA Secure",
   "short_name": "MVF AURA",
-  "description": "Assistente financeira pessoal com modo local e sincronização opcional por conta.",
+  "description": "Assistente financeira com central bancária, temas e sincronização opcional.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
