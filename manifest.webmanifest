@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Minha Vida Financeira — AURA",
+  "name": "Minha Vida Financeira — AURA Connect",
   "short_name": "MVF AURA",
-  "description": "Assistente financeira pessoal, carteiras, cartões e planejamento local.",
+  "description": "Assistente financeira pessoal com modo local e sincronização opcional por conta.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",

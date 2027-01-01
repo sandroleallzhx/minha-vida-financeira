@@ -1,6 +1,6 @@
-/* AURA — somente a interface estática é armazenada no cache; dados financeiros permanecem no localStorage. */
+/* AURA Connect — somente a interface estática é armazenada no cache; dados financeiros permanecem no localStorage. */
 const PREFIX='mvf-next-level-';
-const CACHE=PREFIX+'5.0.0';
+const CACHE=PREFIX+'6.0.0';
 const ROOT=new URL('./',self.registration.scope);
 const INDEX=new URL('index.html',ROOT).href;
 const FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(x=>new URL(x,ROOT).href);
